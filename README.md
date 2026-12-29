@@ -40,3 +40,9 @@ The underwater robot in the photo completed powered pool tests at 2 m. [See the 
 | [spce.ca web experiments](https://github.com/MatthewSak/spce.ca) | Early HTML, CSS, and JavaScript experiments, preserved in the original repository. |
 
 The project READMEs link to public demos, test evidence, and source code where available.
+
+## Project demos
+
+- [Underwater ROV shallow-water test](https://matthewsakhno.com/rov-pool-test-video/) · Pilot console, ballast operation, and the vehicle in the test tank.
+- [VectorUSB local oscillator field simulation](https://matthewsakhno.com/vectorusb-lo-field-simulation/) · Simulated electric field around the differential traces.
+- [Ember rover leaf-detection demo](https://matthewsakhno.com/ember-leaf-perception-demo/) · Outdoor test of the team’s phone-perception app.
