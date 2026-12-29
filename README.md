@@ -14,30 +14,30 @@ The underwater robot in the photo completed powered pool tests at 2 m. [See the 
 
 ## Robotics and test systems
 
-| Project repository | My work |
-|---|---|
-| [Underwater ROV](https://github.com/MatthewSak/underwater-rov) | Designed and built the hull, electronics, and controls for a tethered robot. Tested powered operation at 2 m. |
-| [SN.AI.l motion control](https://github.com/MatthewSak/snail-motion-control) | Designed, assembled, and tested the four-layer ESP32 motion-control board for a Jetson-powered educational robot at ISIR. |
-| [SN.AI.l education robot](https://github.com/MatthewSak/snail-education-robot) | Integrated sensing, ROS 2 navigation, and a browser interface for the educational robot at ISIR. |
-| [Trajekt Sports motor test bench](https://github.com/MatthewSak/trajekt-test-bench) | Built a 15-motor fixture for repeated testing outside the main machine. |
-| [Spark camera rover](https://github.com/MatthewSak/spark-rover) | Built the rover hardware for a team 3D capture project that won first place at SummerHacks 2026. |
-| [Ember wildfire-prevention rover](https://github.com/MatthewSak/ember-wildfire-rover) | Built the rover and its embedded controls for a team prototype that won Best Startup at SOON Fall 2026. |
+| Project repository | My work | Engineering report |
+|---|---|---|
+| [Underwater ROV](https://github.com/MatthewSak/underwater-rov) | Designed and built the hull, electronics, and controls for a tethered robot. Tested powered operation at 2 m. | [PDF](https://github.com/MatthewSak/underwater-rov/blob/main/docs/engineering-report.pdf) |
+| [SN.AI.l motion control](https://github.com/MatthewSak/snail-motion-control) | Designed, assembled, and tested the four-layer ESP32 motion-control board for a Jetson-powered educational robot at ISIR. | [PDF](https://github.com/MatthewSak/snail-motion-control/blob/main/docs/engineering-report.pdf) |
+| [SN.AI.l education robot](https://github.com/MatthewSak/snail-education-robot) | Integrated sensing, ROS 2 navigation, and a browser interface for the educational robot at ISIR. | [PDF](https://github.com/MatthewSak/snail-education-robot/blob/main/docs/engineering-report.pdf) |
+| [Trajekt Sports motor test bench](https://github.com/MatthewSak/trajekt-test-bench) | Built a 15-motor fixture for repeated testing outside the main machine. | [PDF](https://github.com/MatthewSak/trajekt-test-bench/blob/main/docs/engineering-report.pdf) |
+| [Spark camera rover](https://github.com/MatthewSak/spark-rover) | Built the rover hardware for a team 3D capture project that won first place at SummerHacks 2026. | [PDF](https://github.com/MatthewSak/spark-rover/blob/main/docs/engineering-report.pdf) |
+| [Ember wildfire-prevention rover](https://github.com/MatthewSak/ember-wildfire-rover) | Built the rover and its embedded controls for a team prototype that won Best Startup at SOON Fall 2026. | [PDF](https://github.com/MatthewSak/ember-wildfire-rover/blob/main/docs/engineering-report.pdf) |
 
 ## PCB and RF design
 
-| Project repository | My work |
-|---|---|
-| [VectorUSB RF measurement board](https://github.com/MatthewSak/vectorusb-rf) | Designed a four-layer RF readout board and firmware at GeePs. The README describes the design target and planned bench checks. |
-| [Underwater robot tether interface](https://github.com/MatthewSak/auv-interface-pcb) | Designed a USB-C interface with nominal 90 Ω differential routing and ESD protection. |
+| Project repository | My work | Engineering report |
+|---|---|---|
+| [VectorUSB RF measurement board](https://github.com/MatthewSak/vectorusb-rf) | Designed a four-layer RF readout board and firmware at GeePs. The README describes the design target and planned bench checks. | [PDF](https://github.com/MatthewSak/vectorusb-rf/blob/main/docs/engineering-report.pdf) |
+| [Underwater robot tether interface](https://github.com/MatthewSak/auv-interface-pcb) | Designed a USB-C interface with nominal 90 Ω differential routing and ESD protection. | [PDF](https://github.com/MatthewSak/auv-interface-pcb/blob/main/docs/engineering-report.pdf) |
 
 ## Embedded systems, networking, and software
 
-| Project repository | My work |
-|---|---|
-| [ESP8266 weather station](https://github.com/MatthewSak/IoT-ESP8266-Weather-Station) | Built a sensor node that sends temperature and humidity readings to Adafruit IO. The repository includes the original source. |
-| [OpenWrt connectivity recovery](https://github.com/MatthewSak/captive-portal-recovery) | Built a recovery check for my residence connection that distinguishes a live Wi-Fi link from working internet access. |
-| [AMP status for Discord](https://github.com/MatthewSak/AMP-Discord-Webhook) | Wrote an integration that posts game server status through Discord webhooks. |
-| [spce.ca web experiments](https://github.com/MatthewSak/spce.ca) | Early HTML, CSS, and JavaScript experiments, preserved in the original repository. |
+| Project repository | My work | Engineering report |
+|---|---|---|
+| [ESP8266 weather station](https://github.com/MatthewSak/IoT-ESP8266-Weather-Station) | Built a sensor node that sends temperature and humidity readings to Adafruit IO. The repository includes the original source. | [PDF](https://github.com/MatthewSak/IoT-ESP8266-Weather-Station/blob/main/docs/engineering-report.pdf) |
+| [OpenWrt connectivity recovery](https://github.com/MatthewSak/captive-portal-recovery) | Built a recovery check for my residence connection that distinguishes a live Wi-Fi link from working internet access. | [PDF](https://github.com/MatthewSak/captive-portal-recovery/blob/main/docs/engineering-report.pdf) |
+| [AMP status for Discord](https://github.com/MatthewSak/AMP-Discord-Webhook) | Wrote an integration that posts game server status through Discord webhooks. | [PDF](https://github.com/MatthewSak/AMP-Discord-Webhook/blob/main/docs/engineering-report.pdf) |
+| [spce.ca web experiments](https://github.com/MatthewSak/spce.ca) | Early HTML, CSS, and JavaScript experiments, preserved in the original repository. | [PDF](https://github.com/MatthewSak/spce.ca/blob/main/docs/engineering-report.pdf) |
 
 The project READMEs link to public demos, test evidence, and source code where available.
 
