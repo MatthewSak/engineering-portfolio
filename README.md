@@ -2,7 +2,7 @@
 
 I design circuit boards, write embedded firmware, and test the systems they go into.
 
-**Available June–August 2027 for hardware and robotics internships.** I’m especially interested in early-stage teams in the San Francisco Bay Area.
+**Available June–August 2027 for an on-site hardware, embedded systems, or robotics internship in San Francisco.** [Availability, résumé, and contact](https://matthewsakhno.com/summer-2027-internship/)
 
 [Website and contact](https://matthewsakhno.com/#contact) · [LinkedIn](https://www.linkedin.com/in/mattsakhno/) · [Profil en français](https://matthewsakhno.com/fr/)
 
@@ -46,3 +46,11 @@ The project READMEs link to public demos, test evidence, and source code where a
 - [Underwater ROV shallow-water test](https://matthewsakhno.com/rov-pool-test-video/) · Pilot console, ballast operation, and the vehicle in the test tank.
 - [VectorUSB local oscillator field simulation](https://matthewsakhno.com/vectorusb-lo-field-simulation/) · Simulated electric field around the differential traces.
 - [Ember rover leaf-detection demo](https://matthewsakhno.com/ember-leaf-perception-demo/) · Outdoor test of the team’s phone-perception app.
+
+### ROV hydrodynamics
+
+<a href="https://github.com/MatthewSak/underwater-rov#simulation-plots">
+  <img src="https://raw.githubusercontent.com/MatthewSak/underwater-rov/main/media/figures/hydrodynamics-overview.png" width="760" alt="Viscous CFD comparison and analytical drag curves for the underwater ROV and its tether">
+</a>
+
+[System diagram, data, and full-size plots](https://github.com/MatthewSak/underwater-rov#simulation-plots)
