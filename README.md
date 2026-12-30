@@ -6,11 +6,13 @@ I design circuit boards, write embedded firmware, and test the systems they go i
 
 [Website and contact](https://matthewsakhno.com/#contact) · [LinkedIn](https://www.linkedin.com/in/mattsakhno/) · [Profil en français](https://matthewsakhno.com/fr/)
 
-<a href="https://github.com/MatthewSak/underwater-rov">
-  <img src="https://matthewsakhno.com/engineering-a-modular-autonomous-underwater-vehicle/media/assembled-underwater-rov.webp" width="760" alt="The assembled underwater robot with its cylindrical hull, thrusters, and tether">
-</a>
+## Selected engineering work
 
-The underwater robot in the photo completed powered pool tests at 2 m. [See the build and test notes](https://github.com/MatthewSak/underwater-rov).
+| Project visual | What I built and checked |
+|---|---|
+| <img src="https://matthewsakhno.com/engineering-a-modular-autonomous-underwater-vehicle/media/assembled-underwater-rov.webp" width="210" alt="Assembled underwater robot with cylindrical hull, thrusters, and tether"> | **Underwater ROV · Hardware testing**<br>I designed and built the hull, electronics, and controls for this tethered ESP32 robot. It operated at 2 m in powered pool trials.<br>[Test results](https://github.com/MatthewSak/underwater-rov#what-i-measured) · [Pool test video](https://matthewsakhno.com/rov-pool-test-video/) |
+| <img src="https://raw.githubusercontent.com/MatthewSak/vectorusb-rf/main/simulation/csrr-hfss-transmission.webp" width="210" alt="HFSS resonator simulation with an S21 dip near 2.91 GHz"> | **VectorUSB · RF PCB and firmware**<br>I designed the four-layer RF readout board and firmware at GeePs. This plot shows the simulated response of a bare resonator. Bench validation of the readout board is planned.<br>[Simulation and lab evidence](https://github.com/MatthewSak/vectorusb-rf#simulated-and-measured-evidence) · [Case study](https://matthewsakhno.com/vectorusb-rf-instrument/) |
+| <img src="https://raw.githubusercontent.com/MatthewSak/spark-rover/main/media/spark-cad-components.webp" width="210" alt="Spark rover CAD views of the chassis, servo cradle, front hub, and rear hub"> | **Spark · Mechanical design and bring-up**<br>I built the camera rover for our team’s 3D capture demo. I checked steering travel and drive direction before installing the phone.<br>[Rover controls and CAD](https://github.com/MatthewSak/spark-rover#how-the-rover-drives-and-steers) · [Case study](https://matthewsakhno.com/spark-robotic-rover-3d-memories/) |
 
 ## Robotics and test systems
 
