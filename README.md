@@ -11,7 +11,7 @@ I design circuit boards, write embedded firmware, and test the systems they go i
 | Build | What I tested | Files and evidence |
 |---|---|---|
 | Underwater ROV | Powered operation at 2 m. Ethernet recovery was tested separately on the bench. | [Mechanical CAD](https://github.com/MatthewSak/underwater-rov/tree/main/mechanical) · [Firmware and host tests](https://github.com/MatthewSak/underwater-rov/tree/main/firmware) · [Simulation archive](https://github.com/MatthewSak/underwater-rov/releases/tag/simulation-record-v1) |
-| Ember wildfire-prevention rover | Checked the drive and scoop arm independently before the team demonstration. | [Colorized 3D viewer](https://matthewsakhno.com/ember-wildfire-rover/#cad) · [Editable CAD and print parts](https://github.com/MatthewSak/ember-wildfire-rover/tree/main/cad) · [ESP32 controller and host tests](https://github.com/MatthewSak/ember-wildfire-rover/tree/main/firmware) |
+| Ember wildfire-prevention rover | Checked the drive and scoop arm independently before the team demonstration. | [3D model](https://matthewsakhno.com/ember-wildfire-rover/#cad) · [Editable CAD and print parts](https://github.com/MatthewSak/ember-wildfire-rover/tree/main/cad) · [ESP32 controller and host tests](https://github.com/MatthewSak/ember-wildfire-rover/tree/main/firmware) |
 | Spark camera rover | Checked steering travel and propulsion, then demonstrated the rover with the team’s phone-based capture workflow. | [CAD and print parts](https://github.com/MatthewSak/spark-rover/tree/main/cad) · [Public team firmware](https://github.com/sai3000pro/spark/tree/main/firmware) |
 
 ## Selected engineering work

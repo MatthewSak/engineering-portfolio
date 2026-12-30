@@ -20,8 +20,6 @@ Students drive the robot, record sensor inputs, and test a change to the robotâ€
 
 <img src="docs/diagrams/snail-control-and-feedback.png" width="492" alt="Browser controls and depth and lidar sensors connect to the Jetson. The Jetson exchanges motion commands and odometry with the ESP32, which drives the stepper channels and reads encoder feedback.">
 
-[Editable diagram source](docs/diagrams/snail-control-and-feedback.mmd)
-
 I deployed RTAB-Map on the Jetson and displayed its point cloud with three.js. The mapper uses wheel odometry alongside LiDAR scans to estimate motion. During the object recognition demo, estimating distance from pixels inside the detection box let a program act on what it saw. That estimate can also pick up background pixels, which gives students a concrete limitation to explore.
 
 ## In the demos
