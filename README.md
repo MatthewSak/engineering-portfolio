@@ -2,9 +2,17 @@
 
 I design circuit boards, write embedded firmware, and test the systems they go into.
 
-**Available June–August 2027 for an on-site hardware, embedded systems, or robotics internship in San Francisco.** [Availability, résumé, and contact](https://matthewsakhno.com/summer-2027-internship/)
+**Available June–August 2027 for a robotics, electrical engineering, or embedded systems internship.** [Availability, résumé, and contact](https://matthewsakhno.com/summer-2027-internship/)
 
 [Website and contact](https://matthewsakhno.com/#contact) · [Robotics hardware project guide](https://matthewsakhno.com/robotics-projects/) · [LinkedIn](https://www.linkedin.com/in/mattsakhno/) · [Profil en français](https://matthewsakhno.com/fr/)
+
+## Start with the hardware
+
+| Build | What I tested | Files and evidence |
+|---|---|---|
+| Underwater ROV | Powered operation at 2 m. Ethernet recovery was tested separately on the bench. | [Mechanical CAD](https://github.com/MatthewSak/underwater-rov/tree/main/mechanical) · [Firmware and host tests](https://github.com/MatthewSak/underwater-rov/tree/main/firmware) · [Simulation archive](https://github.com/MatthewSak/underwater-rov/releases/tag/simulation-record-v1) |
+| Ember wildfire-prevention rover | Checked the drive and scoop arm independently before the team demonstration. | [Colorized 3D viewer](https://matthewsakhno.com/ember-wildfire-rover/#cad) · [Editable CAD and print parts](https://github.com/MatthewSak/ember-wildfire-rover/tree/main/cad) · [ESP32 controller and host tests](https://github.com/MatthewSak/ember-wildfire-rover/tree/main/firmware) |
+| Spark camera rover | Checked steering travel and propulsion, then demonstrated the rover with the team’s phone-based capture workflow. | [CAD and print parts](https://github.com/MatthewSak/spark-rover/tree/main/cad) · [Public team firmware](https://github.com/sai3000pro/spark/tree/main/firmware) |
 
 ## Selected engineering work
 
@@ -18,38 +26,39 @@ I design circuit boards, write embedded firmware, and test the systems they go i
 
 | Project repository | My work | Engineering report |
 |---|---|---|
-| [Underwater ROV](https://github.com/MatthewSak/underwater-rov) | Designed and built the hull, electronics, and controls for a tethered robot. Tested powered operation at 2 m. | [PDF](https://github.com/MatthewSak/underwater-rov/blob/main/docs/engineering-report.pdf) |
-| [SN.AI.l motion control](https://github.com/MatthewSak/snail-motion-control) | Designed, assembled, and tested the four-layer ESP32 motion-control board for a Jetson-powered educational robot at ISIR. | [PDF](https://github.com/MatthewSak/snail-motion-control/blob/main/docs/engineering-report.pdf) |
-| [SN.AI.l education robot](https://github.com/MatthewSak/snail-education-robot) | Integrated sensing, ROS 2 navigation, and a browser interface for the educational robot at ISIR. | [PDF](https://github.com/MatthewSak/snail-education-robot/blob/main/docs/engineering-report.pdf) |
+| [Underwater ROV](https://github.com/MatthewSak/underwater-rov) | Designed and built the hull, electronics, and controls for a tethered robot. Tested powered operation at 2 m. | [PDF](https://github.com/MatthewSak/underwater-rov/blob/main/docs/engineering-report.pdf) · [LaTeX](https://github.com/MatthewSak/underwater-rov/blob/main/docs/engineering-report.tex) |
+| [SN.AI.l motion control](https://github.com/MatthewSak/snail-motion-control) | Designed, assembled, and tested the four-layer ESP32 motion-control board for a Jetson-powered educational robot at ISIR. | [PDF](https://github.com/MatthewSak/snail-motion-control/blob/main/docs/engineering-report.pdf) · [LaTeX](https://github.com/MatthewSak/snail-motion-control/blob/main/docs/engineering-report.tex) |
+| [SN.AI.l education robot](https://github.com/MatthewSak/snail-education-robot) | Integrated sensing, ROS 2 navigation, and a browser interface for the educational robot at ISIR. | [PDF](https://github.com/MatthewSak/snail-education-robot/blob/main/docs/engineering-report.pdf) · [LaTeX](https://github.com/MatthewSak/snail-education-robot/blob/main/docs/engineering-report.tex) |
 | [Trajekt Sports motor test bench](https://github.com/MatthewSak/trajekt-test-bench) | Built a 15-motor fixture for repeated testing outside the main machine. | [PDF](https://github.com/MatthewSak/trajekt-test-bench/blob/main/docs/engineering-report.pdf) |
-| [Spark camera rover](https://github.com/MatthewSak/spark-rover) | Built the rover hardware for a team 3D capture project that won first place at SummerHacks 2026. | [PDF](https://github.com/MatthewSak/spark-rover/blob/main/docs/engineering-report.pdf) |
-| [Ember wildfire-prevention rover](https://github.com/MatthewSak/ember-wildfire-rover) | Built the rover and its embedded controls for a team prototype that won Best Startup at SOON Fall 2026. | [PDF](https://github.com/MatthewSak/ember-wildfire-rover/blob/main/docs/engineering-report.pdf) |
-
-### Open the CAD and source
-
-| Build | CAD and source |
-| --- | --- |
-| Underwater ROV | [Mechanical CAD](https://github.com/MatthewSak/underwater-rov/tree/main/mechanical) · [ESP32 firmware and pilot console](https://github.com/MatthewSak/underwater-rov/tree/main/firmware) |
-| Spark | [Mechanical CAD and print parts](https://github.com/MatthewSak/spark-rover/tree/main/cad) · [Public team firmware](https://github.com/sai3000pro/spark/tree/main/firmware) |
-| Ember | [Editable CAD and print parts](https://github.com/MatthewSak/ember-wildfire-rover/tree/main/cad) · [ESP32 bench controller](https://github.com/MatthewSak/ember-wildfire-rover/tree/main/firmware) · [Colorized 3D viewer](https://matthewsakhno.com/ember-wildfire-rover/#cad) |
+| [Spark camera rover](https://github.com/MatthewSak/spark-rover) | Built the rover hardware for a team 3D capture project that won first place at SummerHacks 2026. | [PDF](https://github.com/MatthewSak/spark-rover/blob/main/docs/engineering-report.pdf) · [LaTeX](https://github.com/MatthewSak/spark-rover/blob/main/docs/engineering-report.tex) |
+| [Ember wildfire-prevention rover](https://github.com/MatthewSak/ember-wildfire-rover) | Built the rover and its embedded controls for a team prototype that won Best Startup at SOON Fall 2026. | [PDF](https://github.com/MatthewSak/ember-wildfire-rover/blob/main/docs/engineering-report.pdf) · [LaTeX](https://github.com/MatthewSak/ember-wildfire-rover/blob/main/docs/engineering-report.tex) |
 
 ## PCB and RF design
 
 | Project repository | My work | Engineering report |
 |---|---|---|
 | [VectorUSB RF measurement board](https://github.com/MatthewSak/vectorusb-rf) | Designed a four-layer RF readout board and firmware at GeePs. The README describes the design target and planned bench checks. | [PDF](https://github.com/MatthewSak/vectorusb-rf/blob/main/docs/engineering-report.pdf) |
-| [Underwater robot tether interface](https://github.com/MatthewSak/auv-interface-pcb) | Designed a USB-C interface with nominal 90 Ω differential routing and ESD protection. | [PDF](https://github.com/MatthewSak/auv-interface-pcb/blob/main/docs/engineering-report.pdf) |
+| [Underwater robot tether interface](https://github.com/MatthewSak/auv-interface-pcb) | Designed a USB-C interface with nominal 90 Ω differential routing and ESD protection. | [PDF](https://github.com/MatthewSak/auv-interface-pcb/blob/main/docs/engineering-report.pdf) · [LaTeX](https://github.com/MatthewSak/auv-interface-pcb/blob/main/docs/engineering-report.tex) |
 
 ## Embedded systems, networking, and software
 
 | Project repository | My work | Engineering report |
 |---|---|---|
-| [ESP8266 weather station](https://github.com/MatthewSak/IoT-ESP8266-Weather-Station) | Built a sensor node that sends temperature and humidity readings to Adafruit IO. The repository includes the original source. | [PDF](https://github.com/MatthewSak/IoT-ESP8266-Weather-Station/blob/main/docs/engineering-report.pdf) |
-| [OpenWrt connectivity recovery](https://github.com/MatthewSak/captive-portal-recovery) | Built a recovery check for my residence connection that distinguishes a live Wi-Fi link from working internet access. | [PDF](https://github.com/MatthewSak/captive-portal-recovery/blob/main/docs/engineering-report.pdf) |
-| [AMP status for Discord](https://github.com/MatthewSak/AMP-Discord-Webhook) | Wrote an integration that posts game server status through Discord webhooks. | [PDF](https://github.com/MatthewSak/AMP-Discord-Webhook/blob/main/docs/engineering-report.pdf) |
-| [spce.ca web experiments](https://github.com/MatthewSak/spce.ca) | Early HTML, CSS, and JavaScript experiments, preserved in the original repository. | [PDF](https://github.com/MatthewSak/spce.ca/blob/main/docs/engineering-report.pdf) |
+| [ESP8266 weather station](https://github.com/MatthewSak/IoT-ESP8266-Weather-Station) | Built a sensor node that sends temperature and humidity readings to Adafruit IO. The repository includes the original source. | [PDF](https://github.com/MatthewSak/IoT-ESP8266-Weather-Station/blob/main/docs/engineering-report.pdf) · [LaTeX](https://github.com/MatthewSak/IoT-ESP8266-Weather-Station/blob/main/docs/engineering-report.tex) |
+| [OpenWrt connectivity recovery](https://github.com/MatthewSak/captive-portal-recovery) | Built an OpenWrt recovery check that distinguishes a live Wi-Fi link from working internet access. [Run the monitor tests](https://github.com/MatthewSak/captive-portal-recovery/tree/main/monitor) | [PDF](https://github.com/MatthewSak/captive-portal-recovery/blob/main/docs/engineering-report.pdf) · [LaTeX](https://github.com/MatthewSak/captive-portal-recovery/blob/main/docs/engineering-report.tex) |
+| [AMP status for Discord](https://github.com/MatthewSak/AMP-Discord-Webhook) | Wrote an integration that posts game server status through Discord webhooks. | [PDF](https://github.com/MatthewSak/AMP-Discord-Webhook/blob/main/docs/engineering-report.pdf) · [LaTeX](https://github.com/MatthewSak/AMP-Discord-Webhook/blob/main/docs/engineering-report.tex) |
+| [spce.ca web experiments](https://github.com/MatthewSak/spce.ca) | Early HTML, CSS, and JavaScript experiments, preserved in the original repository. | [PDF](https://github.com/MatthewSak/spce.ca/blob/main/docs/engineering-report.pdf) · [LaTeX](https://github.com/MatthewSak/spce.ca/blob/main/docs/engineering-report.tex) |
 
 The project READMEs link to public demos, test evidence, and source code where available.
+
+## Prototypes and systems tools
+
+| Project repository | My work and current test status | Engineering report |
+|---|---|---|
+| [12-joint quadruped](https://github.com/MatthewSak/quadruped-prototype) | Designed a printable chassis and legs in Python CAD. The first leg parts are printed. Full assembly and walking tests are pending. | [PDF](https://github.com/MatthewSak/quadruped-prototype/blob/main/docs/engineering-report.pdf) · [LaTeX](https://github.com/MatthewSak/quadruped-prototype/blob/main/docs/engineering-report.tex) |
+| [Illumination-aware motion detection](https://github.com/MatthewSak/illumination-aware-motion) | Built a fixed-camera detector that rejects exposure shifts. Run the five synthetic tests from the repo. | [PDF](https://github.com/MatthewSak/illumination-aware-motion/blob/main/docs/engineering-report.pdf) · [LaTeX](https://github.com/MatthewSak/illumination-aware-motion/blob/main/docs/engineering-report.tex) |
+| [Codex Safari Bridge](https://github.com/MatthewSak/codex-safari-bridge) | Adapted a mobile Codex interface and built a public demo with fictional conversations. [Try the offline demo](https://matthewsakhno.com/portfolio-assets/codex-safari-workflow-demo.html). | [PDF](https://github.com/MatthewSak/codex-safari-bridge/blob/main/report/safari-bridge.pdf) · [LaTeX](https://github.com/MatthewSak/codex-safari-bridge/blob/main/report/safari-bridge.tex) |
+| [macOS Background Launcher](https://github.com/MatthewSak/macos-background-launcher) | Wrote a shell launcher that uses native task priority and a lock for background work. Includes a Mac smoke test. | [PDF](https://github.com/MatthewSak/macos-background-launcher/blob/main/docs/technical-note.pdf) · [LaTeX](https://github.com/MatthewSak/macos-background-launcher/blob/main/docs/technical-note.tex) |
 
 ## Project demos
 
