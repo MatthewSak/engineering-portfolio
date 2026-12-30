@@ -1,0 +1,6 @@
+flowchart LR
+    Browser["Browser controls and editors"] <-->|"Commands, camera, map"| Jetson["Jetson Orin Nano"]
+    Camera["Depth camera and 360° LiDAR"] --> Jetson
+    Jetson <-->|"Serial commands and odometry"| ESP["ESP32 motion controller"]
+    ESP --> Wheels["Four stepper channels"]
+    Wheels -->|"Encoder feedback"| ESP
