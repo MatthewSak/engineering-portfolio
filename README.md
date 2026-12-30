@@ -4,7 +4,7 @@ I design circuit boards, write embedded firmware, and test the systems they go i
 
 **Available June–August 2027 for an on-site hardware, embedded systems, or robotics internship in San Francisco.** [Availability, résumé, and contact](https://matthewsakhno.com/summer-2027-internship/)
 
-[Website and contact](https://matthewsakhno.com/#contact) · [LinkedIn](https://www.linkedin.com/in/mattsakhno/) · [Profil en français](https://matthewsakhno.com/fr/)
+[Website and contact](https://matthewsakhno.com/#contact) · [Robotics hardware project guide](https://matthewsakhno.com/robotics-projects/) · [LinkedIn](https://www.linkedin.com/in/mattsakhno/) · [Profil en français](https://matthewsakhno.com/fr/)
 
 ## Selected engineering work
 
@@ -24,6 +24,14 @@ I design circuit boards, write embedded firmware, and test the systems they go i
 | [Trajekt Sports motor test bench](https://github.com/MatthewSak/trajekt-test-bench) | Built a 15-motor fixture for repeated testing outside the main machine. | [PDF](https://github.com/MatthewSak/trajekt-test-bench/blob/main/docs/engineering-report.pdf) |
 | [Spark camera rover](https://github.com/MatthewSak/spark-rover) | Built the rover hardware for a team 3D capture project that won first place at SummerHacks 2026. | [PDF](https://github.com/MatthewSak/spark-rover/blob/main/docs/engineering-report.pdf) |
 | [Ember wildfire-prevention rover](https://github.com/MatthewSak/ember-wildfire-rover) | Built the rover and its embedded controls for a team prototype that won Best Startup at SOON Fall 2026. | [PDF](https://github.com/MatthewSak/ember-wildfire-rover/blob/main/docs/engineering-report.pdf) |
+
+### Open the CAD and source
+
+| Build | CAD and source |
+| --- | --- |
+| Underwater ROV | [Mechanical CAD](https://github.com/MatthewSak/underwater-rov/tree/main/mechanical) · [ESP32 firmware and pilot console](https://github.com/MatthewSak/underwater-rov/tree/main/firmware) |
+| Spark | [Mechanical CAD and print parts](https://github.com/MatthewSak/spark-rover/tree/main/cad) · [Public team firmware](https://github.com/sai3000pro/spark/tree/main/firmware) |
+| Ember | [Editable CAD and print parts](https://github.com/MatthewSak/ember-wildfire-rover/tree/main/cad) · [ESP32 bench controller](https://github.com/MatthewSak/ember-wildfire-rover/tree/main/firmware) · [Colorized 3D viewer](https://matthewsakhno.com/ember-wildfire-rover/#cad) |
 
 ## PCB and RF design
 
