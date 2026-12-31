@@ -2,7 +2,7 @@
 
 **Matthew Sakhno · Robotics engineering internship · ISIR, Sorbonne Université · 2025**
 
-I designed, assembled, and tested a four-layer ESP32 motion-control board for an educational robot. It drives four stepper motors, returns wheel odometry to a Jetson Orin Nano, and coordinates battery startup and shutdown.
+I designed, assembled, and tested a four-layer ESP32 motion-control board for an educational robot. It drives four stepper motors, returns wheel odometry to a Jetson Orin Nano, and coordinates PCB startup and Linux shutdown.
 
 ![The assembled SN.AI.l educational robot on the ISIR bench](https://matthewsakhno.com/wp-content/uploads/2021/06/snail-doc-image-1.webp)
 
@@ -17,7 +17,7 @@ I designed, assembled, and tested a four-layer ESP32 motion-control board for an
 
 The Jetson processes the camera and LiDAR data, builds a map, and issues motion requests. The ESP32 supplies timing signals to the stepper drivers and reads the wheel encoders. I routed separate STEP/DIR pairs for individual wheel control and used a shared UART to configure the driver modules. The mounting and connector placement let the team reach the motor terminals inside the assembled chassis.
 
-The power latch had to keep the Jetson online long enough to finish shutting down. Pressing the button starts the robot. The ESP32 then holds the supply on, handles the shutdown request, and releases power after the sequence completes.
+The first button press energizes the PCB rail in hardware. After boot, the ESP32 holds that rail on and pulses the Jetson’s power-button input through a MOSFET module. A later press requests Linux shutdown over isolated USB serial. The ESP32 holds the PCB rail through the sequence and releases the latch at the end. The Jetson’s DC jack remains connected to its separate feed from the battery path.
 
 ## Bring-up and integration
 
