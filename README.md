@@ -18,7 +18,27 @@ I design circuit boards, write embedded firmware, and test the systems they go i
 
 I designed and built the hull, electronics, and controls for this tethered ESP32 robot. It operated at 2 m in powered pool trials. I tested Ethernet recovery separately on the bench.
 
-[Test results](https://github.com/MatthewSak/underwater-rov#what-i-measured) · [Pool test video](https://matthewsakhno.com/rov-pool-test-video/) · [Mechanical CAD](https://github.com/MatthewSak/underwater-rov/tree/main/mechanical) · [Firmware and host tests](https://github.com/MatthewSak/underwater-rov/tree/main/firmware) · [Simulation archive](https://github.com/MatthewSak/underwater-rov/releases/tag/simulation-record-v1)
+[2 m powered pool trial notes](https://matthewsakhno.com/engineering-a-modular-autonomous-underwater-vehicle/#pool-testing) · [Shallow-water integration video](https://matthewsakhno.com/rov-pool-test-video/) · [Test summary](https://github.com/MatthewSak/underwater-rov#what-i-measured) · [Mechanical CAD](https://github.com/MatthewSak/underwater-rov/tree/main/mechanical) · [Firmware and host tests](https://github.com/MatthewSak/underwater-rov/tree/main/firmware) · [Simulation archive](https://github.com/MatthewSak/underwater-rov/releases/tag/simulation-record-v1)
+
+### ESP32 motor-control PCB for Jetson Orin Nano
+
+<a href="https://matthewsakhno.com/building-the-pcb-and-electrical-system-for-sn-ai-l/">
+  <img src="https://matthewsakhno.com/wp-content/uploads/2026/06/snail-cover.webp" width="440" alt="Assembled ESP32 control board between the stepper-driver heat sinks">
+</a>
+
+At ISIR I designed, assembled and tested this four-layer ESP32 motion-control board. On the robot I verified commands from the Jetson and feedback from the wheel encoders.
+
+[Board and bring-up case study](https://matthewsakhno.com/building-the-pcb-and-electrical-system-for-sn-ai-l/) · [Engineering report](https://github.com/MatthewSak/snail-motion-control/blob/main/docs/engineering-report.pdf)
+
+### VectorUSB RF readout board
+
+<a href="https://matthewsakhno.com/vectorusb-rf-instrument/#bring-up">
+  <img src="https://matthewsakhno.com/portfolio-assets/vectorusb-board-720.webp" width="440" alt="Isometric KiCad rendering of the VectorUSB RF measurement board">
+</a>
+
+I designed the four-layer RF readout board and firmware at GeePs. The assembled prototype passed its initial 1.427–5.95 GHz bench sweep. Full RF characterization and coated-resonator testing are pending. The image is the board CAD.
+
+[Initial bench result](https://matthewsakhno.com/vectorusb-rf-instrument/#bring-up) · [Simulation and lab evidence](https://github.com/MatthewSak/vectorusb-rf#simulated-and-measured-evidence) · [Engineering report](https://github.com/MatthewSak/vectorusb-rf/blob/main/docs/engineering-report.pdf)
 
 ### Ember wildfire-prevention rover
 
@@ -36,16 +56,6 @@ I built the camera rover for our team’s phone-based 3D capture demo. I checked
 
 [Controls and tests](https://github.com/MatthewSak/spark-rover#how-the-rover-drives-and-steers) · [CAD and print parts](https://github.com/MatthewSak/spark-rover/tree/main/cad) · [Public team firmware](https://github.com/sai3000pro/spark/tree/main/firmware) · [Case study](https://matthewsakhno.com/spark-robotic-rover-3d-memories/)
 
-### VectorUSB RF readout board
-
-<a href="https://github.com/MatthewSak/vectorusb-rf#simulated-and-measured-evidence">
-  <img src="https://raw.githubusercontent.com/MatthewSak/vectorusb-rf/main/simulation/csrr-hfss-transmission.webp" width="440" alt="HFSS resonator simulation with an S21 dip near 2.91 GHz">
-</a>
-
-I designed the four-layer RF readout board and firmware at GeePs. This plot shows the simulated response of a bare resonator. Bench validation of the readout board is planned.
-
-[Simulation and lab evidence](https://github.com/MatthewSak/vectorusb-rf#simulated-and-measured-evidence) · [Case study](https://matthewsakhno.com/vectorusb-rf-instrument/)
-
 ## Robotics and test systems
 
 - **[Underwater ROV](https://github.com/MatthewSak/underwater-rov)** — Designed and built the hull, electronics, and controls for a tethered robot. Tested powered operation at 2 m. [PDF](https://github.com/MatthewSak/underwater-rov/blob/main/docs/engineering-report.pdf) · [LaTeX](https://github.com/MatthewSak/underwater-rov/blob/main/docs/engineering-report.tex)
@@ -56,7 +66,7 @@ I designed the four-layer RF readout board and firmware at GeePs. This plot show
 
 ## PCB and RF design
 
-- **[VectorUSB RF measurement board](https://github.com/MatthewSak/vectorusb-rf)** — Designed a four-layer RF readout board and firmware at GeePs. The README describes the design target and planned bench checks. [PDF](https://github.com/MatthewSak/vectorusb-rf/blob/main/docs/engineering-report.pdf) · [LaTeX](https://github.com/MatthewSak/vectorusb-rf/blob/main/docs/engineering-report.tex)
+- **[VectorUSB RF measurement board](https://github.com/MatthewSak/vectorusb-rf)** — Designed a four-layer RF readout board and firmware at GeePs. The assembled prototype passed its initial 1.427–5.95 GHz bench sweep. [PDF](https://github.com/MatthewSak/vectorusb-rf/blob/main/docs/engineering-report.pdf) · [LaTeX](https://github.com/MatthewSak/vectorusb-rf/blob/main/docs/engineering-report.tex)
 - **[Underwater robot tether interface](https://github.com/MatthewSak/auv-interface-pcb)** — Designed a USB-C interface with nominal 90 Ω differential routing and ESD protection. [PDF](https://github.com/MatthewSak/auv-interface-pcb/blob/main/docs/engineering-report.pdf) · [LaTeX](https://github.com/MatthewSak/auv-interface-pcb/blob/main/docs/engineering-report.tex)
 
 ## Embedded systems, networking, and software
